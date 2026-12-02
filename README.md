@@ -115,7 +115,6 @@ Pas besoin de `try/catch` dans les controllers : avec Express 5, une erreur dans
 
 - `config/auth.ts` ouvre sa propre connexion MongoDB au lieu de réutiliser `DatabaseConnection`.
 - Better Auth : `trustedOrigins`, `BETTER_AUTH_SECRET`, `BETTER_AUTH_URL` et l'origine CORS en dur → ticket « Better Auth : inscription et connexion depuis le front ».
-- Better Auth enregistre les comptes dans `user` au lieu de `users` → ticket « Better Auth : enregistrer les comptes dans la collection users ».
 - `npm run typecheck` signale **une seule erreur, connue** : `src/config/auth.ts(5,32): error TS2345` (`process.env.MONGO_URI` peut être `undefined`). Le back démarre quand même, car Node ne vérifie pas les types. Toute **autre** erreur doit être corrigée avant de commiter.
 
 ## MongoDB
