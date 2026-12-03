@@ -13,6 +13,9 @@ const db = client.db();
 
 export const auth = betterAuth({
   database: mongodbAdapter(db),
+  user: {
+    modelName: "users", // ticket #161 : collection créée par init-db.js
+  },
   emailAndPassword: { 
     enabled: true, 
   },
